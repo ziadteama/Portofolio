@@ -1,6 +1,6 @@
 # Ziad Teama - Portfolio
 
-A high-performance portfolio website that showcases my journey as an electrical engineering student, full-stack developer, and triathlete. Built with cutting-edge web technologies and designed with a sporty, dynamic aesthetic that reflects my athletic discipline and technical expertise.
+A high-performance portfolio website that showcases my journey as a computer engineering student, full-stack developer, and triathlete. Built with cutting-edge web technologies and designed with a sporty, dynamic aesthetic that reflects my athletic discipline and technical expertise.
 
 ## 🚀 Tech Stack
 
